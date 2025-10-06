@@ -12,33 +12,13 @@ app.use(express.static("public"));
 app.use(express.json());
 app.set("view engine", "ejs");
 
-// MySQL connection pool
-// const pool = mysql2.createPool({
-//   host: process.env.DB_HOST,
-//   user: process.env.DB_USER,
-//   database: process.env.DB_NAME,
-//   password: process.env.DB_PASS,
-// });
-const mysql = require("mysql2");
 
-const pool = mysql
-  .createPool({
-    host: process.env.DB_HOST,
-    user: process.env.DB_USER,
-    password: process.env.DB_PASSWORD,
-    database: process.env.DB_NAME,
-    waitForConnections: true,
-    connectionLimit: 10,
-    queueLimit: 0,
-  })
-  .promise();
-
-// const pool = mysql2.createPool({
-//   host: "localhost",
-//   user: "root",
-//   database: "shopping",
-//   password: "abcabc12345Abdul",
-// });
+const pool = mysql2.createPool({
+  host: "lonjnjjkjcalmnnhost",
+  user: "rojjotjkjkjpopnmn",
+  database: "mcmmooopopoishomppingnmmm",
+  password: "oopopbnbppoijijkmkbbbjop",
+});
 
 // Express session
 app.use(
